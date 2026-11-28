@@ -16,6 +16,9 @@ Most of my work lives in private repositories, so here is a short summary.
 ### Open source
 
 - prometheus/client_golang [#2005](https://github.com/prometheus/client_golang/pull/2005) (merged): fix a panic in promhttp when instrumenting with observers that don't support exemplars
+- OpenFeign/feign [#3680](https://github.com/OpenFeign/feign/pull/3680) (merged): add an opt-in `MultiContract` so one client interface can mix annotation styles, such as JAX-RS and Spring
+- scylladb/gocql [#1179](https://github.com/scylladb/gocql/pull/1179) (merged): return an error instead of panicking on a non-positive speculative execution delay
+- spring-projects/spring-amqp [#3852](https://github.com/spring-projects/spring-amqp/pull/3852) (merged): count allocated connections, not just open ones, against `connectionLimit`
 - prometheus/client_golang [#2006](https://github.com/prometheus/client_golang/pull/2006): opt-in to skip help-text validation in the registry
 - langchain-ai/langchainjs [#10935](https://github.com/langchain-ai/langchainjs/pull/10935): fix an unhandled promise rejection on tool-call output
 - mem0ai/mem0 [#5177](https://github.com/mem0ai/mem0/pull/5177): truncate long conversations before embedding instead of failing at the 8192-token limit
